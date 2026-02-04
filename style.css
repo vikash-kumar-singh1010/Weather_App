@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #74ebd5, #9face6);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.weather-container {
+  background: white;
+  padding: 20px;
+  width: 320px;
+  text-align: center;
+  border-radius: 20px;
+  box-shadow: 10px 15px 25px;
+}
+
+input {
+  width: 90%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+button {
+  padding: 8px 15px;
+  margin: 5px;
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+.location-btn {
+  background-color: #4CAF50;
+  color:black;
+  border: 1px solid black;
+}
+
+.weather-icon {
+  width: 100px;
+}
